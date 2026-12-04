@@ -4,7 +4,7 @@
   "extensions": [
     {
       "name": "SavIA — Exportación YOLO",
-      "description": "Exporta parches de imagen y etiquetas YOLO a partir de las anotaciones de QuPath.",
+      "description": "Exporta parches de imagen y etiquetas YOLO a partir de las anotaciones de QuPath",
       "author": "SavIA",
       "homepage": "https://github.com/SavIA-Lab/int-software-qupath-extension",
       "releases": [
